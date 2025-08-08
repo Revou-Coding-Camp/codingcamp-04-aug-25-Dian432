@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <h1>Your plan for today</h1>
+      <button id="theme-toggle" type="button">🌓</button>
+    </header>
+
+    <form id="todo-form">
+      <input type="text" id="todo-input" placeholder="What's your plane?" required>
+      <input type="date" id="todo-date" required>
+      <button type="submit">Add</button>
+    </form>
+
+    <div class="controls">
+      <select id="status-filter">
+        <option value="all">All</option>
+        <option value="done">Done</option>
+        <option value="undone">Undone</option>
+      </select>
+      <input type="search" id="search-input" placeholder="Search">
+    </div>
+
+    <ul id="todo-list"></ul>
+  </div>
+
+  <script src="js/scipt.js"></script>
+</body>
+</html>
